@@ -1,0 +1,345 @@
+body.html-app main {
+    max-width: 1520px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body.html-app h1 {
+    margin-bottom: 8px;
+}
+
+body.html-app .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+body.html-app .dashboard-header h1 {
+    margin: 0;
+}
+
+body.html-app .top-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+body.html-app .inline-form {
+    margin: 0;
+}
+
+body.html-app .inline-form button {
+    width: auto;
+}
+
+body.html-app label {
+    display: block;
+    margin: 8px 0 6px;
+    font-weight: 600;
+}
+
+body.html-app .small-note {
+    font-size: 0.92rem;
+    color: #475569;
+}
+
+body.html-app .compact-form {
+    margin: 8px 0 0;
+}
+
+body.html-app .compact-form label {
+    margin: 6px 0 4px;
+}
+
+body.html-app .compact-form button {
+    width: auto;
+    margin-top: 10px;
+}
+
+body.html-app .form-inline {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 10px;
+    align-items: end;
+}
+
+body.html-app .form-inline button {
+    margin: 0;
+}
+
+body.html-app .html-page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(420px, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+body.html-app .layout-main,
+body.html-app .layout-side {
+    min-width: 0;
+}
+
+body.html-app .sticky-stack {
+    position: sticky;
+    top: 14px;
+}
+
+body.html-app .panel-card {
+    margin: 0 0 14px;
+}
+
+body.html-app .table-scroll {
+    overflow: auto;
+    max-height: 50vh;
+    border: 1px solid #dbe2ee;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+body.html-app .table-scroll table {
+    margin: 0;
+}
+
+body.html-app .result-list {
+    margin: 8px 0;
+    padding: 0 0 0 22px;
+}
+
+body.html-app .result-list li {
+    margin: 8px 0;
+}
+
+body.html-app .table-summary-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 4px 0 10px;
+}
+
+body.html-app .pager-inline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+body.html-app .pager-inline .inline-form {
+    margin: 0;
+}
+
+body.html-app .pager-inline .pager-btn {
+    padding: 2px 8px;
+    font-size: 0.8rem;
+    border-radius: 7px;
+    line-height: 1.15;
+}
+
+body.html-app .search-card {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+body.html-app .search-inline {
+    margin-bottom: 10px;
+}
+
+body.html-app .button-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background: #1e40af;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.2;
+}
+
+body.html-app .button-link:hover {
+    background: #1d4ed8;
+    text-decoration: none;
+}
+
+body.html-app .search-inline .button-link {
+    width: auto;
+    margin: 0;
+}
+
+body.html-app .action-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 14px;
+}
+
+body.html-app .supplier-actions-stack {
+    grid-template-columns: 1fr;
+}
+
+body.html-app .action-card {
+    margin: 0;
+    padding: 14px;
+}
+
+body.html-app .action-card h3 {
+    margin-bottom: 8px;
+}
+
+body.html-app .action-card .action-form {
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+body.html-app .supplier-actions-stack fieldset {
+    max-height: 240px;
+    overflow: auto;
+    scrollbar-gutter: stable;
+}
+
+body.html-app .login-card {
+    max-width: 100%;
+    width: 100%;
+}
+
+body.html-app .registration-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 16px;
+}
+
+body.html-app .registration-form .form-field {
+    min-width: 0;
+}
+
+body.html-app .registration-form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+}
+
+body.html-app .auth-switch {
+    margin-top: 14px;
+    color: #475569;
+}
+
+body.html-app .table-actions form {
+    margin: 0;
+    width: min(100%, 320px);
+}
+
+body.html-app .table-actions form:last-child {
+    margin-bottom: 0;
+}
+
+body.html-app .table-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 220px;
+}
+
+body.html-app .table-actions form button {
+    width: 100%;
+}
+
+body.html-app .clone-inline-form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    align-items: end;
+    width: 100%;
+}
+
+@media (max-width: 720px) {
+    body.html-app .registration-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+body.html-app .clone-inline-form input {
+    min-width: 160px;
+}
+
+body.html-app .clone-inline-form button {
+    width: auto;
+    min-width: 96px;
+}
+
+body.html-app .checkbox-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 8px 0;
+    font-weight: 400;
+}
+
+body.html-app .checkbox-row input[type="checkbox"] {
+    width: auto;
+}
+
+body.html-app th,
+body.html-app td {
+    padding: 10px 12px;
+}
+
+body.html-app .detail-card {
+    border: 1px solid #dbe2ee;
+    border-radius: 8px;
+    padding: 10px;
+    background: #ffffff;
+}
+
+body.html-app .tree-list,
+body.html-app .tree-list ul {
+    list-style: disc;
+    margin: 6px 0 0 20px;
+    padding: 0;
+}
+
+body.html-app .tree-node-header {
+    margin-bottom: 6px;
+}
+
+body.html-app .tree-node-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 6px 0;
+}
+
+body.html-app .tree-branch > summary {
+    cursor: pointer;
+    color: #1e40af;
+    margin: 6px 0;
+}
+
+body.html-app .inline-danger button {
+    background: #b91c1c;
+}
+
+body.html-app .inline-danger button:hover {
+    background: #dc2626;
+}
+
+@media (max-width: 1080px) {
+    body.html-app .html-page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    body.html-app .sticky-stack {
+        position: static;
+    }
+
+    body.html-app .table-scroll {
+        max-height: none;
+    }
+}
