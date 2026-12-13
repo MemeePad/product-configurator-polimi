@@ -1,4 +1,4 @@
-# Product Configurator - TIW Project 2025-26
+# Product Configurator - Informatic Technologies for the Web Project 2025-26
 
 [![Java](https://img.shields.io/badge/Java-21-ED8B00)](https://openjdk.org/projects/jdk/21/) [![Jakarta Servlet](https://img.shields.io/badge/Jakarta_Servlet-6.0-F8981D)](https://jakarta.ee/specifications/servlet/6.0/) [![Tomcat](https://img.shields.io/badge/Tomcat-10.1-D22128)](https://tomcat.apache.org/) [![MySQL](https://img.shields.io/badge/MySQL-8-4479A1)](https://www.mysql.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE) [![Politecnico di Milano](https://img.shields.io/badge/Politecnico_di_Milano-TIW_2025--26-1D3C6E)](https://www.polimi.it/)
 
