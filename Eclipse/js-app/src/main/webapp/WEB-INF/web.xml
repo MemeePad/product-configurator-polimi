@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>Configurator JS App</display-name>
+
+    <servlet>
+        <servlet-name>ApiClientConfigurationsServlet</servlet-name>
+        <servlet-class>it.polimi.tiw.configurator.web.api.client.ApiClientConfigurationsServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>JsLogoutServlet</servlet-name>
+        <servlet-class>it.polimi.tiw.configurator.web.controller.js.JsLogoutServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ApiSupplierDetailServlet</servlet-name>
+        <servlet-class>it.polimi.tiw.configurator.web.api.supplier.ApiSupplierDetailServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ApiClientConfigurationsServlet</servlet-name>
+        <url-pattern>/api/client/configurations</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ApiClientConfigurationsServlet</servlet-name>
+        <url-pattern>/api/client/configurations/update</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ApiClientConfigurationsServlet</servlet-name>
+        <url-pattern>/api/client/configurations/clone</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>JsLogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ApiSupplierDetailServlet</servlet-name>
+        <url-pattern>/api/supplier/detail</url-pattern>
+    </servlet-mapping>
+
+    <resource-ref>
+        <description>Datasource MySQL per Product Configurator</description>
+        <res-ref-name>jdbc/tiwConfigurator</res-ref-name>
+        <res-type>javax.sql.DataSource</res-type>
+        <res-auth>Container</res-auth>
+    </resource-ref>
+
+    <welcome-file-list>
+        <welcome-file>login</welcome-file>
+    </welcome-file-list>
+</web-app>

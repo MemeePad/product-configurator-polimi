@@ -1,0 +1,427 @@
+body.js-app main {
+    max-width: 1520px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body.js-app #app {
+    margin-top: 14px;
+}
+
+body.js-app .js-page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(420px, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+body.js-app .layout-main,
+body.js-app .layout-side {
+    min-width: 0;
+}
+
+body.js-app .sticky-stack {
+    position: sticky;
+    top: 14px;
+}
+
+body.js-app .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+body.js-app .dashboard-header h1 {
+    margin: 0;
+}
+
+body.js-app .inline-form {
+    margin: 0;
+}
+
+body.js-app .dashboard-header .inline-form {
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+body.js-app .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+body.js-app .toolbar button {
+    width: auto;
+}
+
+body.js-app form {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    padding: 12px;
+}
+
+body.js-app .compact-form {
+    margin: 8px 0 0;
+}
+
+body.js-app .compact-form button {
+    width: auto;
+    margin-top: 10px;
+}
+
+body.js-app .form-inline {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 10px;
+    align-items: end;
+}
+
+body.js-app .form-inline button {
+    margin: 0;
+}
+
+body.js-app .search-card {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+body.js-app .search-form {
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+body.js-app .action-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 14px;
+}
+
+body.js-app .supplier-actions-stack {
+    grid-template-columns: 1fr;
+}
+
+body.js-app .action-card {
+    margin: 0;
+    padding: 14px;
+}
+
+body.js-app .action-card h3 {
+    margin-bottom: 8px;
+}
+
+body.js-app .action-card .action-form {
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+body.js-app .panel-card {
+    margin: 0 0 14px;
+}
+
+body.js-app .table-scroll {
+    overflow: auto;
+    max-height: 50vh;
+    border: 1px solid #dbe2ee;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+body.js-app .table-scroll table {
+    margin: 0;
+}
+
+body.js-app #configurator,
+body.js-app #detailPanel {
+    max-height: 56vh;
+    overflow: auto;
+    padding-right: 6px;
+}
+
+body.js-app .table-actions {
+    white-space: nowrap;
+}
+
+body.js-app .table-actions .action-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+body.js-app .table-actions .action-row button {
+    width: auto;
+}
+
+body.js-app .clone-inline-form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+body.js-app .clone-inline-form input {
+    min-width: 180px;
+}
+
+body.js-app .clone-inline-form button {
+    width: auto;
+}
+
+body.js-app .configurations-table-scroll {
+    overflow-x: hidden;
+}
+
+body.js-app .configurations-table {
+    table-layout: fixed;
+    font-size: 0.9rem;
+}
+
+body.js-app .configurations-table th,
+body.js-app .configurations-table td {
+    padding: 8px;
+    overflow-wrap: anywhere;
+}
+
+body.js-app .configurations-table .cfg-col-id {
+    width: 4%;
+}
+
+body.js-app .configurations-table .cfg-col-name {
+    width: 11%;
+}
+
+body.js-app .configurations-table .cfg-col-root {
+    width: 6%;
+}
+
+body.js-app .configurations-table .cfg-col-date {
+    width: 10.5%;
+}
+
+body.js-app .configurations-table .cfg-col-items {
+    width: 17%;
+}
+
+body.js-app .configurations-table .cfg-col-total {
+    width: 10%;
+}
+
+body.js-app .configurations-table .cfg-col-actions {
+    width: 31%;
+}
+
+body.js-app .configurations-table td:nth-child(7),
+body.js-app .configurations-table th:nth-child(7) {
+    white-space: nowrap;
+}
+
+body.js-app .config-items-list {
+    max-height: 190px;
+    overflow: auto;
+    padding-right: 4px;
+    line-height: 1.25;
+}
+
+body.js-app .config-item {
+    margin-bottom: 5px;
+}
+
+body.js-app .config-item span {
+    white-space: nowrap;
+}
+
+body.js-app .config-actions {
+    white-space: normal;
+}
+
+body.js-app .config-actions .action-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+body.js-app .config-actions button,
+body.js-app .config-actions .clone-inline-form button {
+    width: auto;
+    padding: 7px 8px;
+    font-size: 0.9rem;
+}
+
+body.js-app .config-actions > button {
+    display: block;
+    width: 100%;
+    margin: 0 0 8px;
+}
+
+body.js-app .config-actions .clone-inline-form {
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+    margin: 0;
+    padding: 8px;
+}
+
+body.js-app .config-actions .clone-inline-form input {
+    min-width: 0;
+    padding: 7px 8px;
+}
+
+body.js-app .checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 0;
+    font-weight: 400;
+}
+
+body.js-app .checkbox-row input[type="checkbox"] {
+    width: auto;
+}
+
+body.js-app .detail-card {
+    border: 1px solid #dbe2ee;
+    border-radius: 8px;
+    padding: 10px;
+    background: #ffffff;
+}
+
+body.js-app .tree-list,
+body.js-app .tree-list ul {
+    list-style: disc;
+    margin: 6px 0 0 20px;
+    padding: 0;
+}
+
+body.js-app .tree-node-header {
+    margin-bottom: 6px;
+}
+
+body.js-app .tree-node-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 6px 0;
+}
+
+body.js-app .tree-node-actions button {
+    width: auto;
+}
+
+body.js-app .table-summary-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 4px 0 10px;
+}
+
+body.js-app .pager-inline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+body.js-app .pager-inline button.pager-btn {
+    padding: 2px 8px;
+    font-size: 0.8rem;
+    border-radius: 7px;
+    line-height: 1.15;
+}
+
+body.js-app th,
+body.js-app td {
+    padding: 10px 12px;
+}
+
+body.js-app .supplier-actions-stack fieldset {
+    max-height: 240px;
+    overflow: auto;
+    scrollbar-gutter: stable;
+}
+
+body.js-app .supplier-actions-stack .checkbox-row {
+    margin: 8px 0;
+    align-items: flex-start;
+}
+
+body.js-app .supplier-actions-stack .checkbox-row span {
+    line-height: 1.35;
+}
+
+body.js-app .editable-sku,
+body.js-app .editable-product {
+    cursor: pointer;
+    border-bottom: 1px dashed #2563eb;
+}
+
+body.js-app .editable-sku:hover,
+body.js-app .editable-product:hover {
+    color: #1e40af;
+}
+
+body.js-app .inline-dialog {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 0;
+    width: min(680px, 92vw);
+}
+
+body.js-app .inline-dialog::backdrop {
+    background: rgba(15, 23, 42, 0.45);
+}
+
+body.js-app .inline-dialog .dialog-form {
+    border: none;
+    margin: 0;
+    padding: 14px;
+}
+
+body.js-app .tree-branch > summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+body.js-app .tree-branch > summary::-webkit-details-marker {
+    display: none;
+}
+
+body.js-app .tree-branch > summary::before {
+    content: "▸ ";
+    color: #1e40af;
+}
+
+body.js-app .tree-branch[open] > summary::before {
+    content: "▾ ";
+}
+
+@media (max-width: 1080px) {
+    body.js-app .js-page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    body.js-app .sticky-stack {
+        position: static;
+    }
+
+    body.js-app #configurator,
+    body.js-app #detailPanel,
+    body.js-app .table-scroll {
+        max-height: none;
+    }
+
+    body.js-app .configurations-table-scroll {
+        overflow-x: auto;
+    }
+}
